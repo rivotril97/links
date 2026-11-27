@@ -1,1 +1,14 @@
-# links
+https://github.com/VAST-AI-Research/TripoSG
+https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1
+https://github.com/VAST-AI-Research/UniRig
+https://github.com/EricGuo5513/momask-codes
+https://github.com/shubham-goel/4D-Humans
+https://github.com/vchoutas/smplx
+https://github.com/NVIDIA/Audio2Face-3D
+https://github.com/ahujasid/mcp-for-blender
+https://github.com/blender/blender
+https://github.com/hkchengrex/MMAudio
+https://github.com/colour-science/colour
+https://github.com/hzwer/ECCV2022-RIFE
+https://github.com/xinntao/Real-ESRGAN
+https://github.com/WyattBlue/auto-editor
